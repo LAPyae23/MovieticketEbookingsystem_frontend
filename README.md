@@ -1,73 +1,26 @@
-# Welcome to your Lovable project
+# Celestix Booking UI
 
-## Project info
+The frontend for Celestix, a movie ticket booking system. Customers can browse movies, pick showtimes and seats, and order food. Admins can manage movies, theaters, showtimes, bookings, and refunds.
 
-**URL**: https://lovable.dev/projects/eac0ebf2-871a-472d-9a46-a9e74605f610
+**Live demo:** https://celestix-demo.vercel.app (runs on sample data from the `demo` branch)
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+- **Discovery:** now showing and coming soon lists, search, and genre filters
+- **Booking:** showtime selection, a seat map with price tiers, and checkout
+- **Food and combos:** order snacks alongside tickets
+- **Profile:** upcoming bookings, history, food orders, and refund requests
+- **Admin dashboard:** manage movies, genres, food, showtimes, theaters, seat pricing, bookings, and refunds
 
-**Use Lovable**
+## Tech stack
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/eac0ebf2-871a-472d-9a46-a9e74605f610) and start prompting.
+React, TypeScript, Vite, Tailwind CSS, shadcn/ui, React Router, and TanStack Query.
 
-Changes made via Lovable will be committed automatically to this repo.
+## Run locally
 
-**Use your preferred IDE**
+This app needs a running Celestix API. Copy `.env.example` to `.env` and set `VITE_API_BASE_URL`, then run:
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+npm install --legacy-peer-deps
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/eac0ebf2-871a-472d-9a46-a9e74605f610) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
