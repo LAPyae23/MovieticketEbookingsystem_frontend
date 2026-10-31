@@ -5,6 +5,7 @@ import { Label } from "@/components/ui/label";
 import { Card } from "@/components/ui/card";
 import { EyeIcon, EyeOffIcon } from "lucide-react";
 import { fetchApi } from "@/lib/api";
+import { demoLogin } from "@/demo/demoApi";
 
 interface LoginFormProps {
   onSwitchToRegister?: () => void;
@@ -95,6 +96,15 @@ export const LoginForm = ({ onSwitchToRegister, onForgotPassword, onLogin, onClo
       <div className="relative z-10 min-h-screen flex items-center justify-center p-4">
         <Card className="w-full max-w-md p-8 glass-card">
           <div className="text-center space-y-6">
+            {import.meta.env.VITE_DEMO_MODE === 'true' && (
+              <div className="space-y-2 rounded-lg border border-white/20 p-3">
+                <p className="text-sm text-white">Try the demo, no account needed</p>
+                <div className="flex gap-2">
+                  <Button type="button" className="flex-1" onClick={() => demoLogin("USER")}>Customer</Button>
+                  <Button type="button" variant="outline" className="flex-1" onClick={() => demoLogin("ADMIN")}>Admin</Button>
+                </div>
+              </div>
+            )}
             {/* Logo */}
             <div className="flex items-center justify-center space-x-2 mb-8">
               <div className="w-8 h-8 bg-gradient-accent rounded-lg flex items-center justify-center">
